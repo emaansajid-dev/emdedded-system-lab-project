@@ -21,3 +21,5 @@ Maps the Task 1 class diagram, state machine, and simulation onto a physical Ard
 ## Task 4: Pedestrian System Hardware Realization & Interrupts
 
 Maps the Task 2 pedestrian crossing system onto a real Arduino Uno and compares polling-based vs. interrupt-based (`ISR`) push-button detection.
+
+## Task 5: Connecting two microcontrollers 
